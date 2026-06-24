@@ -1,0 +1,21 @@
+# Compiled binaries
+01-intro/demoapp/cmd/app/app
+*.exe
+*.dll
+*.so
+*.dylib
+
+# Test / coverage artifacts
+*.test
+*.out
+coverage.txt
+
+# Editor / OS junk
+.DS_Store
+.idea/
+.vscode/
+*.swp
+
+# Go workspace files (uncomment if you don't want to commit go.work)
+# go.work
+# go.work.sum
